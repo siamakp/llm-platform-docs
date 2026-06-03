@@ -38,8 +38,12 @@ and it handles implementation details while wiring in required services:
 
 - Graph orchestration
 - Observability hooks
-- State and checkpoint integration
 - Tool, MCP server, and retrieval orchestration
+- State and checkpoint integration, including:
+  - Conversation-scoped state loading through the configured checkpointer
+  - Message history hydration in LLM-compatible chat format
+  - State persistence after each turn
+  - Pluggable storage backends via LangGraph checkpointer interfaces
 
 Each generated app provides a generic LlmApp interface. An app can also
 define custom methods. The generic LlmApp interface enables consistent

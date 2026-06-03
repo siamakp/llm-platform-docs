@@ -4,6 +4,7 @@
 
 - [Architecture Overview](architecture/overview.md)
 - [Framework Repos](architecture/repositories.md)
+- [Graph evolution](architecture/graph-evolution.md)
 - [App Runtime Interface](architecture/app-runtime-interface.md)
 - [App Packaging](architecture/app-packaging.md)
 - [Conversations and Message History](features/conversations-and-history.md)

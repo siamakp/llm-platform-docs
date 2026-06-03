@@ -12,7 +12,13 @@ to decide whether a user query can benefit from retrieving additional
 context from a specific RAG store and including it in the request
 context.
 
-In addition to the Planner making a decision to consult a RAG
-store, the user can also provide an explicit retrieval request in
-the `AppRequest` sent to the app.
+The foundry provides end-to-end retrieval orchestration:
+
+- Collection configuration ingestion from app runtime settings
+- Planner-assisted routing to the most relevant retrieval path
+- Backend-agnostic retrieval execution for configured stores
+- Retrieval context integration before answer generation
+
+In addition to planner-selected retrieval, a client can provide
+an explicit retrieval request in the `AppRequest` sent to the app.
 
