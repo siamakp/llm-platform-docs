@@ -17,10 +17,16 @@ The manifest describes an app by providing these attributes:
 - `title`
 - `description`
 - `version`
+- `dependencies.python`
+- `icon.path`
 - `capabilities`
 
 These fields make an app discoverable in an app catalog. The `app_id` value
 is used by `llm-app-server` for routing user requests to the correct app.
+
+- `dependencies.python` declares pip requirement strings the runtime installs
+    during app import before the app module is loaded.
+- `icon.path` points to the app icon file under the app's `assets/` folder.
 
 ## App factory
 
